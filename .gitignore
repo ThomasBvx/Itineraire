@@ -1,0 +1,6 @@
+*.aux
+*.log
+*.toc
+*.o
+*.pyc
+__pycache__/
